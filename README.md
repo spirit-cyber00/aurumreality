@@ -35,19 +35,6 @@ Built with Next.js 15 (App Router), React 19, Tailwind CSS v4 and Supabase (data
 - **Lead delivery.** Every enquiry is saved to the database, emailed to the team (Resend) with one-tap reply links, acknowledged by email to the visitor, and added as a row in a Google Sheet. The campaign (UTM), referrer and landing page are recorded with each lead.
 - **Spam protection.** A hidden honeypot field, Cloudflare Turnstile and rate limiting.
 
-### Admin panel (`/admin`)
-
-Sign-in is by email and password, and only allowlisted emails get access.
-
-- **Dashboard.** New leads and listings by status.
-- **Leads.** An inbox with filters by status and intent, notes, one-click call, WhatsApp or email, and CSV export.
-- **Listings.** Create, edit, publish or unpublish, feature, reorder, set status, upload and arrange photos, and add SEO titles and descriptions.
-- **Areas.** Introduction, body, highlights, photo and photo credit for each area.
-- **Testimonials and Events.** Events hide themselves automatically once their end date passes.
-- **Business details.** Phone, WhatsApp, email, office, hours, RERA number, founder details, social links, hero text and the home-page figures, all used across the site.
-- **Instagram.** A one-time "Connect Instagram" button. After that the latest posts sync daily and the access token renews itself.
-
-Every save in the admin updates the live site straight away.
 
 ### SEO
 
